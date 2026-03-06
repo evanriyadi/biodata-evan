@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="">
+    <title>Biodata-nama</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+      <div class="container">
+        <img src="evan.png" alt="Foto Profil" class="profile-img">
+    <h1>Evan Riyadi</h1>
+        <h2>
+          <table border="1">
+            <tr>
+              <th>data</th>
+              <th>keterangan</th>
+            </tr>
+            <tr>
+                <td>Tempat, Tanggal Lahir</td>
+                <td>Bandung, 24 April 2008</td>
+            </tr>
+            <tr>
+                <td>Alamat</td>
+                <td>Jl. Baturengat No 60</td>
+            </tr>
+            <tr>
+                <td>Jenis Kelamin</td>
+                <td>Laki-laki</td>
+            </tr>
+          </table>
+
+        </h2>
+        <h2>
+          Riwayat Pendidikan
+          <ol>
+            <li>SDN 5 CIGONDEWAH KALER</li>
+            <li>SMPN 55 BANDUNG</li>
+            <li>SMKN 11 BANDUNG</li>
+          </ol>
+        </h2>
+        
+        <h2>
+          Kontak
+          <ul>
+            <li>WhatsApp: 0895422642751</li>
+            <li><a href="https://www.instagram.com/vnryda_?igsh=dnlsZHphbGg0Z2c3" target="_blank">Instagram</a></li>
+            <li>Email: evanriyadi776@gmail.com</li>
+          </ul>
+        </h2>
+        
+        <h2>
+          <b>HUBUNGI SAYA</b>
+        </h2>
+        
+        <!-- Input Teks Biasa -->
+          <label for="Nama">Nama:</label>
+          <input type="text" id="Nama" name="Nama" placeholder="Tulis nama anda">
+
+          <label for="Email">Email:</label>
+          <input type="text" id="Email" name="Email" placeholder="Tulis nama anda">
+
+          <style>
+            input, textarea {
+              width: 300px;
+              box-sizing: border-box;
+              padding: 4px;
+            }
+          </style>
+            
+          <textarea
+            rows="4" placeholder="Tulis pesan disini">
+          </textarea>
+    <form id="myForm">
+    <input type="text" id="name" placeholder="Nama">
+    <input type="email" id="email" placeholder="Email">
+    
+    <input type="submit" value="Submit">
+</form>
+
+<script>
+    document.getElementById("myForm").addEventListener("submit", function(e) {
+        const name = document.getElementById("name").value.trim();
+        const email = document.getElementById("email").value.trim();
+
+        if (name === "" || email === "") {
+            e.preventDefault(); 
+            alert("Peringatan: Semua field harus diisi!");
+        }
+    });
+</script>
+      </div>
+  </body>
+</html>
